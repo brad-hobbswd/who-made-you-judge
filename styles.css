@@ -3846,3 +3846,39 @@ footer p{
   .reading-section{padding:54px 20px !important}
   .reading-section p{font-size:16px}
 }
+
+
+/* =====================================================
+   RESTORE ORIGINAL FULL-WIDTH BANNER PRESENTATION
+   Preserve images/banner.png exactly as supplied.
+   No cropping, framing, rounded card, or forced height.
+===================================================== */
+.hero{
+  display:block !important;
+  width:100% !important;
+  max-width:none !important;
+  height:auto !important;
+  min-height:0 !important;
+  margin:0 0 0 !important;
+  padding:0 !important;
+  overflow:visible !important;
+  background:transparent !important;
+  line-height:0 !important;
+}
+.hero-banner{
+  display:block !important;
+  width:100% !important;
+  max-width:none !important;
+  height:auto !important;
+  max-height:none !important;
+  min-height:0 !important;
+  object-fit:initial !important;
+  object-position:initial !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}
+@media(max-width:768px){
+  .hero{width:100% !important;margin:0 !important;padding:0 !important}
+  .hero-banner{width:100% !important;height:auto !important;object-fit:initial !important}
+}
