@@ -3782,3 +3782,67 @@ footer p{
   .who-series-links{flex-direction:column;gap:5px}
   .footer-links{gap:8px 13px}
 }
+
+
+/* =====================================================
+   CONTRAST REPAIR — QUOTE & FINAL READING CALLOUT
+   Explicit end-of-file overrides prevent legacy rules
+   from washing out text against pale section backgrounds.
+===================================================== */
+.quote-section{
+  background:#17232e !important;
+  color:#f7f3eb !important;
+  padding:76px 24px !important;
+}
+.quote-section .container,
+.quote-section blockquote{
+  color:#f7f3eb !important;
+}
+.quote-section blockquote{
+  max-width:780px;
+  font-family:"Cormorant Garamond",serif;
+  font-size:clamp(2rem,3.6vw,2.8rem);
+  line-height:1.4;
+  font-style:italic;
+  text-shadow:none;
+}
+.quote-section::before,
+.quote-section::after{
+  background:#c6a866 !important;
+}
+.reading-section{
+  background:#17232e !important;
+  color:#f1eee8 !important;
+  padding:76px 24px !important;
+}
+.reading-section .container,
+.reading-section .section-header,
+.reading-section h2,
+.reading-section p{
+  color:#f1eee8 !important;
+}
+.reading-section h2{font-size:clamp(2rem,3.2vw,2.7rem)}
+.reading-section p{
+  max-width:760px;
+  margin:0 auto 30px;
+  font-size:17px;
+  line-height:1.85;
+  opacity:1 !important;
+}
+.reading-section .gold-line{
+  background:#c6a866 !important;
+}
+.reading-section .primary-button{
+  background:#c6a866 !important;
+  color:#17232e !important;
+  border:1px solid #c6a866;
+}
+.reading-section .primary-button:hover{
+  background:#e0c98f !important;
+  color:#17232e !important;
+}
+@media(max-width:768px){
+  .quote-section{padding:54px 20px !important}
+  .reading-section{padding:54px 20px !important}
+  .reading-section p{font-size:16px}
+}
