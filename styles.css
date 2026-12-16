@@ -3882,3 +3882,36 @@ footer p{
   .hero{width:100% !important;margin:0 !important;padding:0 !important}
   .hero-banner{width:100% !important;height:auto !important;object-fit:initial !important}
 }
+
+
+/* Desktop banner inset: retain natural image ratio without edge-to-edge stretch */
+.hero{
+  width:100% !important;
+  max-width:1320px !important;
+  margin:0 auto !important;
+  padding:38px 4.2vw 0 !important;
+  box-sizing:border-box !important;
+  height:auto !important;
+  min-height:0 !important;
+  overflow:visible !important;
+}
+.hero-banner{
+  width:100% !important;
+  height:auto !important;
+  max-height:none !important;
+  object-fit:initial !important;
+  border-radius:4px !important;
+  box-shadow:none !important;
+}
+@media(max-width:768px){
+  .hero{
+    width:100% !important;
+    max-width:none !important;
+    padding:14px 14px 0 !important;
+  }
+  .hero-banner{
+    width:100% !important;
+    height:auto !important;
+    border-radius:3px !important;
+  }
+}
