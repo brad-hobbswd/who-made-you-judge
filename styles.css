@@ -3915,3 +3915,63 @@ footer p{
     border-radius:3px !important;
   }
 }
+
+
+/* =====================================================
+   HOMEPAGE BANNER FRAME + CLEAR INTRODUCTION SPACING
+   Restore a visible surround around the original banner.
+   Keep the welcome copy separate rather than overlapping.
+===================================================== */
+.hero{
+  display:block !important;
+  width:min(100% - 48px,1320px) !important;
+  max-width:1320px !important;
+  margin:26px auto 0 !important;
+  padding:26px 34px 28px !important;
+  box-sizing:border-box !important;
+  background:#f5f1e9 !important;
+  border:1px solid rgba(185,154,90,.16) !important;
+  border-radius:14px !important;
+  box-shadow:0 12px 34px rgba(27,38,50,.09) !important;
+  overflow:visible !important;
+  line-height:0 !important;
+}
+.hero-banner{
+  display:block !important;
+  width:100% !important;
+  height:auto !important;
+  max-height:none !important;
+  object-fit:initial !important;
+  object-position:initial !important;
+  border-radius:3px !important;
+  box-shadow:none !important;
+}
+.section-intro{
+  position:relative !important;
+  z-index:auto !important;
+  max-width:850px !important;
+  margin:46px auto 76px !important;
+  padding:30px 38px !important;
+  background:#fffdf9 !important;
+  border-top:2px solid var(--gold) !important;
+  box-shadow:0 10px 28px rgba(27,38,50,.055) !important;
+  text-align:center !important;
+  font-family:"Cormorant Garamond",serif !important;
+  font-size:clamp(1.2rem,1.8vw,1.45rem) !important;
+  line-height:1.75 !important;
+}
+@media(max-width:768px){
+  .hero{
+    width:calc(100% - 28px) !important;
+    margin:14px auto 0 !important;
+    padding:12px !important;
+    border-radius:9px !important;
+  }
+  .hero-banner{border-radius:2px !important}
+  .section-intro{
+    width:calc(100% - 36px) !important;
+    margin:30px auto 54px !important;
+    padding:24px 20px !important;
+    font-size:18px !important;
+  }
+}
