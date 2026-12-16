@@ -3975,3 +3975,77 @@ footer p{
     font-size:18px !important;
   }
 }
+
+
+/* =====================================================
+   FINAL HOMEPAGE HERO CLEANUP
+   No decorative container around the banner and no
+   floating/card treatment around the welcome paragraph.
+===================================================== */
+main:has(> .hero) > .hero{
+  display:block !important;
+  width:min(92%,1200px) !important;
+  max-width:1200px !important;
+  height:auto !important;
+  min-height:0 !important;
+  margin:26px auto 0 !important;
+  padding:0 !important;
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  overflow:visible !important;
+  line-height:0 !important;
+}
+main:has(> .hero) > .hero > .hero-banner{
+  display:block !important;
+  width:100% !important;
+  max-width:100% !important;
+  height:auto !important;
+  max-height:none !important;
+  min-height:0 !important;
+  margin:0 !important;
+  padding:0 !important;
+  object-fit:initial !important;
+  object-position:initial !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+}
+main:has(> .hero) > .section-intro{
+  position:static !important;
+  display:block !important;
+  width:min(92%,900px) !important;
+  max-width:900px !important;
+  margin:0 auto 44px !important;
+  padding:8px 20px 0 !important;
+  background:transparent !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  text-align:center !important;
+  font-family:"Cormorant Garamond",serif !important;
+  font-size:clamp(1.15rem,1.65vw,1.35rem) !important;
+  line-height:1.7 !important;
+  color:#50545a !important;
+}
+main:has(> .hero) > .section-intro em{color:var(--navy) !important}
+@media(max-width:768px){
+  main:has(> .hero) > .hero{
+    width:92% !important;
+    margin:16px auto 0 !important;
+    padding:0 !important;
+  }
+  main:has(> .hero) > .hero > .hero-banner{
+    width:100% !important;
+    height:auto !important;
+    border-radius:0 !important;
+  }
+  main:has(> .hero) > .section-intro{
+    width:92% !important;
+    margin:0 auto 28px !important;
+    padding:8px 6px 0 !important;
+    font-size:17px !important;
+    line-height:1.7 !important;
+  }
+}
